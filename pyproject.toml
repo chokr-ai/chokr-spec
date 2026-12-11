@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
   "jsonschema>=4.22,<5",
   "rfc8785>=0.1.4,<0.2",
-  "cryptography>=48,<51",
+  "cryptography>=48,<52",
 ]
 
 [project.urls]
